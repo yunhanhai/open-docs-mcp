@@ -1,0 +1,37 @@
+{
+  "name": "open-docs-mcp",
+  "version": "0.1.0",
+  "description": "Context7 \u5f00\u6e90\u66ff\u4ee3\u54c1 \u2014 \u5b8c\u5168\u81ea\u6258\u7ba1\u7684\u5e93\u6587\u6863\u67e5\u8be2 MCP \u670d\u52a1\u5668",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "open-docs-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "documentation",
+    "context7",
+    "llm",
+    "ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "better-sqlite3": "^11.9.1",
+    "@mozilla/readability": "^0.5.0",
+    "turndown": "^7.2.0",
+    "linkedom": "^0.18.9"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/turndown": "^5.0.5",
+    "@types/node": "^22.15.3",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.3"
+  }
+}
